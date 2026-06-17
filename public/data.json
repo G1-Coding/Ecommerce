@@ -1,0 +1,1342 @@
+{
+    "clothes": [
+        {
+            "id": 1,
+            "name": "Basic T-Shirt",
+            "type": "Top",
+            "price": 15.99,
+            "stock": 5,
+            "image": {
+                "img": "/img/mainimg.png",
+                "img1": "/img/img1.png",
+                "img2": "/img/img2.png",
+                "img3": "/img/img3.png",
+                "img4": "/img/img4.png"
+            }
+        },
+        {
+            "id": 2,
+            "name": "Denim Jeans",
+            "type": "Bottom",
+            "price": 29.99,
+            "stock": 5,
+            "image": {
+                "img": "/img/mainjean.png",
+                "img1": "/img/jean1.png",
+                "img2": "/img/jean2.png",
+                "img3": "/img/jean3.png",
+                "img4": "/img/jean4.png"
+            }
+        },
+        {
+            "id": 3,
+            "name": "SLY BLACK HOODIE ZIP LEGACY",
+            "type": "Bottom",
+            "price": 29.99,
+            "stock": 5,
+            "image": {
+                "img": "/img/mainhodi.png",
+                "img1": "/img/hodi1.png",
+                "img2": "/img/hodi2.png",
+                "img3": "/img/hodi3.png",
+                "img4": "/img/hodi4.png"
+            }
+        },
+        {
+            "id": 4,
+            "name": "OWL BOXY POLO STRIPED",
+            "type": "Bottom",
+            "price": 29.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgm/mainsert1.png",
+                "img1": "/imgm/sert1.png",
+                "img2": "/imgm/sert2.png",
+                "img3": "/imgm/sert3.png",
+                "img4": "/imgm/sert4.png"
+            }
+        },
+        {
+            "id": 5,
+            "name": "Oversized Polo Shirt With Zip",
+            "type": "Bottom",
+            "price": 30.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgm/mainsert2.png",
+                "img1": "/imgm/sert21.png",
+                "img2": "/imgm/sert22.png",
+                "img3": "/imgm/sert23.png",
+                "img4": "/imgm/sert24.png"
+            }
+        },
+        {
+            "id": 6,
+            "name": "Regular Polo Shirt",
+            "type": "Bottom",
+            "price": 17.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgm/mainsert3.png",
+                "img1": "/imgm/sert31.png",
+                "img2": "/imgm/sert32.png",
+                "img3": "/imgm/sert33.png",
+                "img4": "/imgm/sert34.png"
+            }
+        },
+        {
+            "id": 7,
+            "name": "Regular Fit Striped Polo Shirt",
+            "type": "Bottom",
+            "price": 45.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgm/mainsert4.png",
+                "img1": "/imgm/sert41.png",
+                "img2": "/imgm/sert42.png",
+                "img3": "/imgm/sert43.png",
+                "img4": "/imgm/sert44.png"
+            }
+        },
+        {
+            "id": 8,
+            "name": "OWL CROP DENIM JACKET",
+            "type": "Bottom",
+            "price": 20.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgm/mainsert5.png",
+                "img1": "/imgm/sert51.png",
+                "img2": "/imgm/sert52.png",
+                "img3": "/imgm/sert53.png",
+                "img4": "/imgm/sert54.png"
+            }
+        },
+        {
+            "id": 9,
+            "name": "OWL DENIM PLEAT STRIPED JACKET",
+            "type": "Bottom",
+            "price": 29.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgm/mainsert6.png",
+                "img1": "/imgm/sert61.png",
+                "img2": "/imgm/sert62.png",
+                "img3": "/imgm/sert63.png",
+                "img4": "/imgm/sert64.png"
+            }
+        },
+        {
+            "id": 10,
+            "name": "OWL KHAKI CROP JACKET",
+            "type": "Bottom",
+            "price": 36.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgm/mainsert7.png",
+                "img1": "/imgm/sert71.png",
+                "img2": "/imgm/sert72.png",
+                "img3": "/imgm/sert73.png",
+                "img4": "/imgm/sert74.png"
+            }
+        },
+        {
+            "id": 11,
+            "name": "Running Sweatpants",
+            "type": "Bottom",
+            "price": 14.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgm/mainsert8.png",
+                "img1": "/imgm/sert81.png",
+                "img2": "/imgm/sert82.png",
+                "img3": "/imgm/sert83.png",
+                "img4": "/imgm/sert84.png"
+            }
+        },
+        {
+            "id": 12,
+            "name": "Relaxed Fit Wide-Leg Denim Jeans",
+            "type": "Bottom",
+            "price": 25.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgm/mainsert9.png",
+                "img1": "/imgm/sert91.png",
+                "img2": "/imgm/sert92.png",
+                "img3": "/imgm/sert93.png",
+                "img4": "/imgm/sert94.png"
+            }
+        },
+        {
+            "id": 13,
+            "name": "Regular Cargo Trousers",
+            "type": "Bottom",
+            "price": 29.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgm/mainsert10.png",
+                "img1": "/imgm/sert101.png",
+                "img2": "/imgm/sert102.png",
+                "img3": "/imgm/sert103.png",
+                "img4": "/imgm/sert104.png"
+            }
+        },
+        {
+            "id": 14,
+            "name": "Relaxed Fit Polo Shirt",
+            "type": "Bottom",
+            "price": 34.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgm/mainsert11.png",
+                "img1": "/imgm/sert111.png",
+                "img2": "/imgm/sert112.png",
+                "img3": "/imgm/sert113.png",
+                "img4": "/imgm/sert114.png"
+            }
+        },
+        {
+            "id": 15,
+            "name": "Baggy Denim Jeans",
+            "type": "Bottom",
+            "price": 26.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgm/mainsert12.png",
+                "img1": "/imgm/sert121.png",
+                "img2": "/imgm/sert122.png",
+                "img3": "/imgm/sert123.png",
+                "img4": "/imgm/sert124.png"
+            }
+        },
+        {
+            "id": 16,
+            "name": "OWL BOXY POLO STRIPED",
+            "type": "Bottom",
+            "price": 30.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgm/mainsert1.png",
+                "img1": "/imgm/sert1.png",
+                "img2": "/imgm/sert2.png",
+                "img3": "/imgm/sert3.png",
+                "img4": "/imgm/sert4.png"
+            }
+        },
+        {
+            "id": 17,
+            "name": "OWL CROP DENIM JACKET",
+            "type": "Bottom",
+            "price": 15.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgm/mainsert5.png",
+                "img1": "/imgm/sert51.png",
+                "img2": "/imgm/sert52.png",
+                "img3": "/imgm/sert53.png",
+                "img4": "/imgm/sert54.png"
+            }
+        },
+        {
+            "id": 18,
+            "name": "OWL KHAKI CROP JACKET",
+            "type": "Bottom",
+            "price": 20.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgm/mainsert7.png",
+                "img1": "/imgm/sert71.png",
+                "img2": "/imgm/sert72.png",
+                "img3": "/imgm/sert73.png",
+                "img4": "/imgm/sert74.png"
+            }
+        },
+        {
+            "id": 19,
+            "name": "Regular Polo Shirt",
+            "type": "Bottom",
+            "price": 34.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgm/mainsert3.png",
+                "img1": "/imgm/sert31.png",
+                "img2": "/imgm/sert32.png",
+                "img3": "/imgm/sert33.png",
+                "img4": "/imgm/sert34.png"
+            }
+        },
+        {
+            "id": 20,
+            "name": "Regular Cargo Trousers",
+            "type": "Bottom",
+            "price": 18.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgm/mainsert10.png",
+                "img1": "/imgm/sert101.png",
+                "img2": "/imgm/sert102.png",
+                "img3": "/imgm/sert103.png",
+                "img4": "/imgm/sert104.png"
+            }
+        }
+        
+    ],
+    "shoes": [
+        {
+            "id": 101,
+            "name": "Streetwear Shoes",
+            "type": "ksk",
+            "price": 105,
+            "stock": 5,
+            "image": {
+                "img": "/imgS/mainsho1.png",
+                "img1": "/imgS/sho1.png",
+                "img2": "/imgS/sho2.png",
+                "img3": "/imgS/sho3.png",
+                "img4": "/imgS/sho4.png"
+            }
+        },
+        {
+            "id": 102,
+            "name": "Slide Sandals",
+            "type": "ksk",
+            "price": 50.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgS/mainsho2.png",
+                "img1": "/imgS/sho21.png",
+                "img2": "/imgS/sho22.png",
+                "img3": "/imgS/sho23.png",
+                "img4": "/imgS/sho24.png"
+            }
+        },
+        {
+            "id": 103,
+            "name": "Sandals",
+            "type": "ksk",
+            "price": 20.50,
+            "stock": 5,
+            "image": {
+                "img": "/imgS/mainsho3.png",
+                "img1": "/imgS/sho31.png",
+                "img2": "/imgS/sho32.png",
+                "img3": "/imgS/sho33.png",
+                "img4": "/imgS/sho34.png"
+            }
+        },
+        {
+            "id": 104,
+            "name": "Sandals",
+            "type": "ksk",
+            "price": 22.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgS/mainsho4.png",
+                "img1": "/imgS/sho41.png",
+                "img2": "/imgS/sho42.png",
+                "img3": "/imgS/sho43.png",
+                "img4": "/imgS/sho44.png"
+            }
+        },
+        {
+            "id": 105,
+            "name": "Court Sneakers",
+            "type": "ksk",
+            "price": 35.50,
+            "stock": 5,
+            "image": {
+                "img": "/imgS/mainsho5.png",
+                "img1": "/imgS/sho51.png",
+                "img2": "/imgS/sho52.png",
+                "img3": "/imgS/sho53.png",
+                "img4": "/imgS/sho54.png"
+            }
+        },
+        {
+            "id": 106,
+            "name": "Lifestyle Sneaker",
+            "type": "ksk",
+            "price": 105,
+            "stock": 5,
+            "image": {
+                "img": "/imgS/mainsho6.png",
+                "img1": "/imgS/sho61.png",
+                "img2": "/imgS/sho62.png",
+                "img3": "/imgS/sho63.png",
+                "img4": "/imgS/sho64.png"
+            }
+        },
+        {
+            "id": 107,
+            "name": "Lifestyle Sneakers",
+            "type": "ksk",
+            "price": 22.35,
+            "stock": 5,
+            "image": {
+                "img": "/imgS/mainsho7.png",
+                "img1": "/imgS/sho71.png",
+                "img2": "/imgS/sho72.png",
+                "img3": "/imgS/sho73.png",
+                "img4": "/imgS/sho74.png"
+            }
+        },
+        {
+            "id": 108,
+            "name": "Performance Running Sneakers",
+            "type": "ksk",
+            "price": 25.50,
+            "stock": 5,
+            "image": {
+                "img": "/imgS/mainsho8.png",
+                "img1": "/imgS/sho81.png",
+                "img2": "/imgS/sho82.png",
+                "img3": "/imgS/sho83.png",
+                "img4": "/imgS/sho84.png"
+            }
+        },
+        {
+            "id": 109,
+            "name": "Lightweight Running Sneakers",
+            "type": "ksk",
+            "price": 30.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgS/mainsho9.png",
+                "img1": "/imgS/sho91.png",
+                "img2": "/imgS/sho92.png",
+                "img3": "/imgS/sho93.png",
+                "img4": "/imgS/sho94.png"
+            }
+        },
+        {
+            "id": 110,
+            "name": "Retro Culture Sneakers",
+            "type": "ksk",
+            "price": 33.65,
+            "stock": 5,
+            "image": {
+                "img": "/imgS/mainsho10.png",
+                "img1": "/imgS/sho101.png",
+                "img2": "/imgS/sho102.png",
+                "img3": "/imgS/sho103.png",
+                "img4": "/imgS/sho104.png"
+            }
+        },
+        {
+            "id": 111,
+            "name": "Lifestyle Sneakers",
+            "type": "ksk",
+            "price": 111.11,
+            "stock": 5,
+            "image": {
+                "img": "/imgS/mainsho11.png",
+                "img1": "/imgS/sho111.png",
+                "img2": "/imgS/sho112.png",
+                "img3": "/imgS/sho113.png",
+                "img4": "/imgS/sho114.png"
+            }
+        },
+        {
+            "id": 112,
+            "name": "Racing Running Sneakers",
+            "type": "ksk",
+            "price": 25.26,
+            "stock": 5,
+            "image": {
+                "img": "/imgS/mainsho12.png",
+                "img1": "/imgS/sho121.png",
+                "img2": "/imgS/sho122.png",
+                "img3": "/imgS/sho123.png",
+                "img4": "/imgS/sho124.png"
+            }
+        },
+        {
+            "id": 113,
+            "name": "Streetwear Shoes",
+            "type": "ksk",
+            "price": 24.75,
+            "stock": 5,
+            "image": {
+                "img": "/imgS/mainsho1.png",
+                "img1": "/imgS/sho1.png",
+                "img2": "/imgS/sho2.png",
+                "img3": "/imgS/sho3.png",
+                "img4": "/imgS/sho4.png"
+            }
+        },
+        {
+            "id": 114,
+            "name": "Court Sneakers",
+            "type": "ksk",
+            "price": 25.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgS/mainsho5.png",
+                "img1": "/imgS/sho51.png",
+                "img2": "/imgS/sho52.png",
+                "img3": "/imgS/sho53.png",
+                "img4": "/imgS/sho54.png"
+            }
+        },
+        {
+            "id": 115,
+            "name": "Sandals",
+            "type": "ksk",
+            "price": 20.50,
+            "stock": 5,
+            "image": {
+                "img": "/imgS/mainsho3.png",
+                "img1": "/imgS/sho31.png",
+                "img2": "/imgS/sho32.png",
+                "img3": "/imgS/sho33.png",
+                "img4": "/imgS/sho34.png"
+            }
+        },
+        {
+            "id": 116,
+            "name": "AG-Slippers",
+            "type": "ksk",
+            "price": 17.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgS/mainsho9.png",
+                "img1": "/imgS/sho91.png",
+                "img2": "/imgS/sho92.png",
+                "img3": "/imgS/sho93.png",
+                "img4": "/imgS/sho94.png"
+            }
+        },
+        {
+            "id": 117,
+            "name": "Running Sneakers",
+            "type": "ksk",
+            "price": 27.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgS/mainsho2.png",
+                "img1": "/imgS/sho21.png",
+                "img2": "/imgS/sho22.png",
+                "img3": "/imgS/sho23.png",
+                "img4": "/imgS/sho24.png"
+            }
+        },
+        {
+            "id": 118,
+            "name": "Lifestyle Sneakers",
+            "type": "ksk",
+            "price": 25.75,
+            "stock": 5,
+            "image": {
+                "img": "/imgS/mainsho11.png",
+                "img1": "/imgS/sho111.png",
+                "img2": "/imgS/sho112.png",
+                "img3": "/imgS/sho113.png",
+                "img4": "/imgS/sho114.png"
+            }
+        },
+        {
+            "id": 119,
+            "name": "Retro Culture Sneakers",
+            "type": "ksk",
+            "price": 39.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgS/mainsho8.png",
+                "img1": "/imgS/sho81.png",
+                "img2": "/imgS/sho82.png",
+                "img3": "/imgS/sho83.png",
+                "img4": "/imgS/sho84.png"
+            }
+        },
+        {
+            "id": 120,
+            "name": "Retro Culture Sneakers",
+            "type": "ksk",
+            "price": 20.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgS/mainsho4.png",
+                "img1": "/imgS/sho41.png",
+                "img2": "/imgS/sho42.png",
+                "img3": "/imgS/sho43.png",
+                "img4": "/imgS/sho44.png"
+            }
+        }
+    ],
+    "women": [
+        {
+            "id": 201,
+            "name": "BYDI EZZA DRESS",
+            "type": "ksk",
+            "price": 85.99,
+            "stock": 5,
+            "image": {
+                "img": "/img/maindress.png",
+                "img1": "/img/dress1.png",
+                "img2": "/img/dress2.png",
+                "img3": "/img/dress3.png",
+                "img4": "/img/dress4.png"
+            }
+        },
+        {
+            "id": 202,
+            "name": "Mini Pleat Skirt",
+            "type": "ksk",
+            "price": 22.99,
+            "stock": 5,
+            "image": {
+                "img": "/img/mainskirt.png",
+                "img1": "/img/skirt1.png",
+                "img2": "/img/skirt2.png",
+                "img3": "/img/skirt3.png",
+                "img4": "/img/skirt4.png"
+            }
+        },
+        {
+            "id": 203,
+            "name": "Halter Top",
+            "type": "ksk",
+            "price": 25.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgw/mainw1.png",
+                "img1": "/imgw/w1.png",
+                "img2": "/imgw/w2.png",
+                "img3": "/imgw/w3.png",
+                "img4": "/imgw/w4.png"
+            }
+        },
+        {
+            "id": 204,
+            "name": "Regular Fitted T-Shirt",
+            "type": "ksk",
+            "price": 19.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgw/mainw2.png",
+                "img1": "/imgw/w21.png",
+                "img2": "/imgw/w22.png",
+                "img3": "/imgw/w23.png",
+                "img4": "/imgw/w24.png"
+            }
+        },
+        {
+            "id": 205,
+            "name": "Graphic Short-Sleeve T-Shirt",
+            "type": "ksk",
+            "price": 20.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgw/mainw3.png",
+                "img1": "/imgw/w31.png",
+                "img2": "/imgw/w32.png",
+                "img3": "/imgw/w33.png",
+                "img4": "/imgw/w34.png"
+            }
+        },
+        {
+            "id": 206,
+            "name": "Basic Dress",
+            "type": "ksk",
+            "price": 25.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgw/mainw4.png",
+                "img1": "/imgw/w41.png",
+                "img2": "/imgw/w42.png",
+                "img3": "/imgw/w43.png",
+                "img4": "/imgw/w44.png"
+            }
+        },
+        {
+            "id": 207,
+            "name": "Bow Shoulder Detail Dress",
+            "type": "ksk",
+            "price": 30.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgw/mainw5.png",
+                "img1": "/imgw/w51.png",
+                "img2": "/imgw/w52.png",
+                "img3": "/imgw/w53.png",
+                "img4": "/imgw/w54.png"
+            }
+        },
+        {
+            "id": 208,
+            "name": "Collared Mini Dress",
+            "type": "ksk",
+            "price": 15.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgw/mainw6.png",
+                "img1": "/imgw/w61.png",
+                "img2": "/imgw/w62.png",
+                "img3": "/imgw/w63.png",
+                "img4": "/imgw/w64.png"
+            }
+        },
+        {
+            "id": 209,
+            "name": "Halter Top",
+            "type": "ksk",
+            "price": 50.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgw/mainw7.png",
+                "img1": "/imgw/w71.png",
+                "img2": "/imgw/w72.png",
+                "img3": "/imgw/w73.png",
+                "img4": "/imgw/w74.png"
+            }
+        },
+        {
+            "id": 210,
+            "name": "Regular Denim Jacket",
+            "type": "ksk",
+            "price": 25.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgw/mainw8.png",
+                "img1": "/imgw/w81.png",
+                "img2": "/imgw/w82.png",
+                "img3": "/imgw/w83.png",
+                "img4": "/imgw/w84.png"
+            }
+        },
+        {
+            "id": 211,
+            "name": "Cropped Denim Jacket",
+            "type": "ksk",
+            "price": 27.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgw/mainw9.png",
+                "img1": "/imgw/w91.png",
+                "img2": "/imgw/w92.png",
+                "img3": "/imgw/w93.png",
+                "img4": "/imgw/w94.png"
+            }
+        },
+        {
+            "id": 212,
+            "name": "Black Bomber Jacket",
+            "type": "ksk",
+            "price": 29.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgw/mainw10.png",
+                "img1": "/imgw/w101.png",
+                "img2": "/imgw/w102.png",
+                "img3": "/imgw/w103.png",
+                "img4": "/imgw/w104.png"
+            }
+        },
+        {
+            "id": 213,
+            "name": "Mini Skirt",
+            "type": "ksk",
+            "price": 19.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgw/mainw11.png",
+                "img1": "/imgw/w111.png",
+                "img2": "/imgw/w112.png",
+                "img3": "/imgw/w113.png",
+                "img4": "/imgw/w114.png"
+            }
+        },
+        {
+            "id": 214,
+            "name": "Camo Mini Skirt",
+            "type": "ksk",
+            "price": 40.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgw/mainw12.png",
+                "img1": "/imgw/w121.png",
+                "img2": "/imgw/w122.png",
+                "img3": "/imgw/w123.png",
+                "img4": "/imgw/w124.png"
+            }
+        },
+        {
+            "id": 215,
+            "name": "Moomin Embroidered Wide-Leg Jeans",
+            "type": "ksk",
+            "price": 20.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgw/mainw13.png",
+                "img1": "/imgw/w131.png",
+                "img2": "/imgw/w132.png",
+                "img3": "/imgw/w133.png",
+                "img4": "/imgw/w134.png"
+            }
+        },
+        {
+            "id": 216,
+            "name": "Half-Zip Striped Knit Polo Sweater",
+            "type": "ksk",
+            "price": 35.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgw/mainw8.png",
+                "img1": "/imgw/w81.png",
+                "img2": "/imgw/w82.png",
+                "img3": "/imgw/w83.png",
+                "img4": "/imgw/w84.png"
+            }
+        },
+        {
+            "id": 217,
+            "name": "Halter Top",
+            "type": "ksk",
+            "price": 19.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgw/mainw3.png",
+                "img1": "/imgw/w31.png",
+                "img2": "/imgw/w32.png",
+                "img3": "/imgw/w33.png",
+                "img4": "/imgw/w34.png"
+            }
+        },
+        {
+            "id": 218,
+            "name": "Camo Mini Skirt",
+            "type": "ksk",
+            "price": 25.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgw/mainw5.png",
+                "img1": "/imgw/w51.png",
+                "img2": "/imgw/w52.png",
+                "img3": "/imgw/w53.png",
+                "img4": "/imgw/w54.png"
+            }
+        },
+        {
+            "id": 219,
+            "name": "Striped Polo Crop Top",
+            "type": "ksk",
+            "price": 32.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgw/mainw9.png",
+                "img1": "/imgw/w91.png",
+                "img2": "/imgw/w92.png",
+                "img3": "/imgw/w93.png",
+                "img4": "/imgw/w94.png"
+            }
+        },
+        {
+            "id": 220,
+            "name": "Basic Skirt",
+            "type": "ksk",
+            "price": 29.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgw/mainw1.png",
+                "img1": "/imgw/w1.png",
+                "img2": "/imgw/w2.png",
+                "img3": "/imgw/w3.png",
+                "img4": "/imgw/w4.png"
+            }
+        }
+    ],
+    "bags": [
+        {
+            "id": 301,
+            "name": "SPOILED BUCKLE HANDLE BAG",
+            "type": "Bag",
+            "price": 85.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgb/mainbag1.png",
+                "img1": "/imgb/bag1.png",
+                "img2": "/imgb/bag2.png",
+                "img3": "/imgb/bag3.png",
+                "img4": "/imgb/bag4.png"
+            }
+        },
+        {
+            "id": 302,
+            "name": "Suede Trapezoid Tote Bag",
+            "type": "Bag",
+            "price": 60.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgb/mainbag2.png",
+                "img1": "/imgb/bag21.png",
+                "img2": "/imgb/bag22.png",
+                "img3": "/imgb/bag23.png",
+                "img4": "/imgb/bag24.png"
+            }
+        },
+        {
+            "id": 303,
+            "name": "Vegan Suede Leather Bag",
+            "type": "Bag",
+            "price": 59.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgb/mainbag3.png",
+                "img1": "/imgb/bag31.png",
+                "img2": "/imgb/bag32.png",
+                "img3": "/imgb/bag33.png",
+                "img4": "/imgb/bag34.png"
+            }
+        },
+        {
+            "id": 304,
+            "name": "Elongated Structured Shoulder Bag",
+            "type": "Bag",
+            "price": 65.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgb/mainbag4.png",
+                "img1": "/imgb/bag41.png",
+                "img2": "/imgb/bag42.png",
+                "img3": "/imgb/bag43.png",
+                "img4": "/imgb/bag44.png"
+            }
+        },
+        {
+            "id": 305,
+            "name": "Vegan Suede Leather Bag",
+            "type": "Bag",
+            "price": 85.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgb/mainbag5.png",
+                "img1": "/imgb/bag51.png",
+                "img2": "/imgb/bag52.png",
+                "img3": "/imgb/bag53.png",
+                "img4": "/imgb/bag54.png"
+            }
+        },
+        {
+            "id": 306,
+            "name": "Sporty Travel Bag",
+            "type": "Bag",
+            "price": 89.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgb/mainbag6.png",
+                "img1": "/imgb/bag61.png",
+                "img2": "/imgb/bag62.png",
+                "img3": "/imgb/bag63.png",
+                "img4": "/imgb/bag64.png"
+            }
+        },
+        {
+            "id": 307,
+            "name": "Sporty Travel Bag",
+            "type": "Bag",
+            "price": 89.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgb/mainbag11.png",
+                "img1": "/imgb/bag111.png",
+                "img2": "/imgb/bag112.png",
+                "img3": "/imgb/bag113.png",
+                "img4": "/imgb/bag114.png"
+            }
+        },
+        {
+            "id": 308,
+            "name": "Cargo Shoulder Bag",
+            "type": "Bag",
+            "price": 89.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgb/mainbag12.png",
+                "img1": "/imgb/bag121.png",
+                "img2": "/imgb/bag122.png",
+                "img3": "/imgb/bag123.png",
+                "img4": "/imgb/bag124.png"
+            }
+        },
+        {
+            "id": 309,
+            "name": "Elongated Structured Shoulder Bag",
+            "type": "Bag",
+            "price": 89.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgb/mainbag4.png",
+                "img1": "/imgb/bag41.png",
+                "img2": "/imgb/bag42.png",
+                "img3": "/imgb/bag43.png",
+                "img4": "/imgb/bag44.png"
+            }
+        },
+        {
+            "id": 310,
+            "name": "SPOILED BUCKLE HANDLE BAG",
+            "type": "Bag",
+            "price": 89.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgb/mainbag1.png",
+                "img1": "/imgb/bag1.png",
+                "img2": "/imgb/bag2.png",
+                "img3": "/imgb/bag3.png",
+                "img4": "/imgb/bag4.png"
+            }
+        },
+        {
+            "id": 311,
+            "name": "Backpack",
+            "type": "Bag",
+            "price": 49.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgb/mainbag7.png",
+                "img1": "/imgb/bag71.png",
+                "img2": "/imgb/bag72.png",
+                "img3": "/imgb/bag73.png",
+                "img4": "/imgb/bag74.png"
+            }
+        },
+        {
+            "id": 312,
+            "name": "Backpack",
+            "type": "Bag",
+            "price": 85.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgb/mainbag8.png",
+                "img1": "/imgb/bag81.png",
+                "img2": "/imgb/bag82.png",
+                "img3": "/imgb/bag83.png",
+                "img4": "/imgb/bag84.png"
+            }
+        },
+        {
+            "id": 313,
+            "name": "Backpack",
+            "type": "Bag",
+            "price": 65.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgb/mainbag9.png",
+                "img1": "/imgb/bag91.png",
+                "img2": "/imgb/bag92.png",
+                "img3": "/imgb/bag93.png",
+                "img4": "/imgb/bag94.png"
+            }
+        },
+        {
+            "id": 314,
+            "name": "Camping Bag",
+            "type": "Bag",
+            "price": 79.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgb/mainbag10.png",
+                "img1": "/imgb/bag101.png",
+                "img2": "/imgb/bag102.png",
+                "img3": "/imgb/bag103.png",
+                "img4": "/imgb/bag104.png"
+            }
+        },
+        {
+            "id": 315,
+            "name": "Suede Trapezoid Tote Bag",
+            "type": "Bag",
+            "price": 60.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgb/mainbag2.png",
+                "img1": "/imgb/bag21.png",
+                "img2": "/imgb/bag22.png",
+                "img3": "/imgb/bag23.png",
+                "img4": "/imgb/bag24.png"
+            }
+        },
+        {
+            "id": 316,
+            "name": "Suede Trapezoid Tote Bag",
+            "type": "Bag",
+            "price": 60.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgb/mainbag6.png",
+                "img1": "/imgb/bag61.png",
+                "img2": "/imgb/bag62.png",
+                "img3": "/imgb/bag63.png",
+                "img4": "/imgb/bag64.png"
+            }
+        },
+        {
+            "id": 317,
+            "name": "Suede Trapezoid Tote Bag",
+            "type": "Bag",
+            "price": 60.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgb/mainbag5.png",
+                "img1": "/imgb/bag51.png",
+                "img2": "/imgb/bag52.png",
+                "img3": "/imgb/bag53.png",
+                "img4": "/imgb/bag54.png"
+            }
+        },
+        {
+            "id": 318,
+            "name": "Backpack",
+            "type": "Bag",
+            "price": 60.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgb/mainbag7.png",
+                "img1": "/imgb/bag71.png",
+                "img2": "/imgb/bag72.png",
+                "img3": "/imgb/bag73.png",
+                "img4": "/imgb/bag74.png"
+            }
+        },
+        {
+            "id": 319,
+            "name": "Backpack",
+            "type": "Bag",
+            "price": 60.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgb/mainbag11.png",
+                "img1": "/imgb/bag111.png",
+                "img2": "/imgb/bag112.png",
+                "img3": "/imgb/bag113.png",
+                "img4": "/imgb/bag114.png"
+            }
+        },
+        {
+            "id": 320,
+            "name": "Camping Bag",
+            "type": "Bag",
+            "price": 60.99,
+            "stock": 5,
+            "image": {
+                "img": "/imgb/mainbag9.png",
+                "img1": "/imgb/bag91.png",
+                "img2": "/imgb/bag92.png",
+                "img3": "/imgb/bag93.png",
+                "img4": "/imgb/bag94.png"
+            }
+        }
+    ],
+    "hats": [
+        {
+            "id": 401,
+            "name": "Cap With Printed",
+            "type": "Bag",
+            "price": 12.99,
+            "stock": 5,
+            "image": {
+                "img": "/imga/imga1.png",
+                "img1": "/imga/a1.png",
+                "img2": "/imga/a2.png",
+                "img3": "/imga/a3.png"
+            }
+        },
+        {
+            "id": 402,
+            "name": "Cap With Embroidery",
+            "type": "Bag",
+            "price": 15.99,
+            "stock": 5,
+            "image": {
+                "img": "/imga/imga2.png",
+                "img1": "/imga/a21.png",
+                "img2": "/imga/a22.png",
+                "img3": "/imga/a23.png"
+            }
+        },
+        {
+            "id": 403,
+            "name": "Cap With Embroidery",
+            "type": "Bag",
+            "price": 9.99,
+            "stock": 5,
+            "image": {
+                "img": "/imga/imga3.png",
+                "img1": "/imga/a31.png",
+                "img2": "/imga/a32.png",
+                "img3": "/imga/a33.png"
+            }
+        },
+        {
+            "id": 404,
+            "name": "Basketball Cap",
+            "type": "Bag",
+            "price": 10.99,
+            "stock": 5,
+            "image": {
+                "img": "/imga/imga4.png",
+                "img1": "/imga/a41.png",
+                "img2": "/imga/a42.png",
+                "img3": "/imga/a43.png"
+            }
+        },
+        {
+            "id": 405,
+            "name": "Sunglasses",
+            "type": "Bag",
+            "price": 10.99,
+            "stock": 5,
+            "image": {
+                "img": "/imga/imga5.png",
+                "img1": "/imga/a51.png",
+                "img2": "/imga/a52.png",
+                "img3": "/imga/a53.png"
+            }
+        },
+        {
+            "id": 406,
+            "name": "Glasses",
+            "type": "Bag",
+            "price": 9.99,
+            "stock": 5,
+            "image": {
+                "img": "/imga/imga6.png",
+                "img1": "/imga/a61.png",
+                "img2": "/imga/a62.png",
+                "img3": "/imga/a63.png"
+            }
+        },
+        {
+            "id": 407,
+            "name": "Glasses",
+            "type": "Bag",
+            "price": 10.99,
+            "stock": 5,
+            "image": {
+                "img": "/imga/imga7.png",
+                "img1": "/imga/a71.png",
+                "img2": "/imga/a72.png",
+                "img3": "/imga/a73.png"
+            }
+        },
+        {
+            "id": 408,
+            "name": "Shade Glasses",
+            "type": "Bag",
+            "price": 8.99,
+            "stock": 5,
+            "image": {
+                "img": "/imga/imga8.png",
+                "img1": "/imga/a81.png",
+                "img2": "/imga/a82.png",
+                "img3": "/imga/a83.png"
+            }
+        },
+        {
+            "id": 409,
+            "name": "Glasses",
+            "type": "Bag",
+            "price": 11.99,
+            "stock": 5,
+            "image": {
+                "img": "/imga/imga9.png",
+                "img1": "/imga/a91.png",
+                "img2": "/imga/a92.png",
+                "img3": "/imga/a93.png"
+            }
+        },
+        {
+            "id": 410,
+            "name": "Shade Glasses",
+            "type": "Bag",
+            "price": 8.99,
+            "stock": 5,
+            "image": {
+                "img": "/imga/imga10.png",
+                "img1": "/imga/a101.png",
+                "img2": "/imga/a102.png",
+                "img3": "/imga/a103.png"
+            }
+        },
+        {
+            "id": 411,
+            "name": "Shade Glasses",
+            "type": "Bag",
+            "price": 10.99,
+            "stock": 5,
+            "image": {
+                "img": "/imga/imga11.png",
+                "img1": "/imga/a111.png",
+                "img2": "/imga/a112.png",
+                "img3": "/imga/a113.png"
+            }
+        },
+        {
+            "id": 412,
+            "name": "Glasses",
+            "type": "Bag",
+            "price": 12.99,
+            "stock": 5,
+            "image": {
+                "img": "/imga/imga12.png",
+                "img1": "/imga/a121.png",
+                "img2": "/imga/a122.png",
+                "img3": "/imga/a123.png"
+            }
+        },
+         {
+            "id": 413,
+            "name": "Long Socks",
+            "type": "Bag",
+            "price": 1.90,
+            "stock": 5,
+            "image": {
+                "img": "/imga/imga13.png",
+                "img1": "/imga/a131.png",
+                "img2": "",
+                "img3": ""
+            }
+        },
+         {
+            "id": 414,
+            "name": "Low Cut Socks",
+            "type": "Bag",
+            "price": 1.90,
+            "stock": 5,
+            "image": {
+                "img": "/imga/imga14.png",
+                "img1": "/imga/a141.png",
+                "img2": "",
+                "img3": ""
+            }
+        },
+         {
+            "id": 415,
+            "name": "Low Cut Socks",
+            "type": "Bag",
+            "price": 1.90,
+            "stock": 5,
+            "image": {
+                "img": "/imga/imga15.png",
+                "img1": "/imga/a151.png",
+                "img2": "",
+                "img3": ""
+            }
+        },
+         {
+            "id": 416,
+            "name": "Low Cut Socks",
+            "type": "Bag",
+            "price": 1.90,
+            "stock": 5,
+            "image": {
+                "img": "/imga/imga16.png",
+                "img1": "/imga/a161.png",
+                "img2": "",
+                "img3": ""
+            }
+        }
+        
+    ]
+}
